@@ -1,1 +1,1 @@
-Welcome to the edwig wiki!
+![Edwig logo](https://github.com/af83/edwig/wiki/images/edwig_logo.png)
